@@ -10,7 +10,7 @@
 
 <!-- Stats (kiri) dengan rank letter (force bust cache) + Top Languages pie chart (kanan) -->
 <div align="center">
-  <img height="180em" src="https://hafisch-stats.vercel.app/api?username=hafisc&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=0&v=202602101823&dummy=fixcache2" />
+  <img height="180em" src="https://hafisch-stats.vercel.app/api?username=hafisc&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=0&v=20260505rank_s" />
   <img height="180em" src="https://hafisch-stats.vercel.app/api/top-langs/?username=hafisc&theme=synthwave&hide_border=true&layout=pie&hide=html,css" />
 </div>
 
